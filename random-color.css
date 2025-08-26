@@ -1,0 +1,13 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+} 
+
+.box {
+    border: 1px solid black;
+    height: 15rem;
+    width: 40rem;
+    margin-top: 2rem;
+}
